@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [infra/aws/get-b3-active-tickers](/ThiagoPanini/engineering-golden-case/wiki/infra∕aws∕get‒b3‒active‒tickers) | v0.0.1 |
+| [infra/aws/get-b3-active-tickers](/ThiagoPanini/engineering-golden-case/wiki/infra∕aws∕get‒b3‒active‒tickers) | v0.1.0 |
 
 ## How to Use
 
